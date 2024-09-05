@@ -22,7 +22,7 @@ To flash the ATtiny85 with your code, follow these steps:
 2. **Connect the Components:**
    Use the following diagram to connect your ATtiny85 to the Arduino UNO:
 
-   ![ATtiny85 Programming Setup](https://github.com/SahilRaut/ATtiny85-Gift-Box/assets/66782904/1eb3010b-ce1f-47c8-b5bd-f3fac7fa5f58)
+   <img src="https://github.com/SahilRaut/ATtiny85-Gift-Box/assets/66782904/1eb3010b-ce1f-47c8-b5bd-f3fac7fa5f58" width="700" alt="ATtiny85 Gift Box"> 
 
    Please make sure all connections are secure and match the diagram.
 
