@@ -47,9 +47,7 @@ To flash the ATtiny85 with your code, follow these steps:
    - Once the upload is complete, you should see a "Done uploading" message in the Arduino IDE.
    - The ATtiny85 is now programmed and ready to be used in your project.
 
-For more detailed instructions on flashing the ATtiny85, including troubleshooting tips, [click here](https://github.com/SahilRaut/ATtiny85-Gift-Box/wiki/Flashing-the-Atiny85).
 
-[... rest of the content ...]
 
 
 
